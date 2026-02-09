@@ -1,0 +1,21 @@
+name: OrbPlugin
+version: 1.0
+main: com.orbplugin.OrbPlugin
+api-version: 1.21
+author: YourName
+description: Orb, Shard, and Essence system with Crux Multipliers
+
+commands:
+  orbgui:
+    description: Opens the orb selection GUI
+    usage: /orbgui
+  essence:
+    description: Essence management commands
+    usage: /essence <info|reset>
+  crux:
+    description: Check or modify Crux Multipliers
+    usage: /crux [player] [set|add|remove] [amount]
+  upgrade:
+    description: Give upgrade items to players
+    usage: /upgrade <player> <shard|essence>
+    permission: orbplugin.admin
